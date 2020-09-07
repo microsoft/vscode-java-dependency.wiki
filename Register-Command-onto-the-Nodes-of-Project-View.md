@@ -65,11 +65,11 @@ If you want to register a command on that node, you can write your when clause i
     ...
     "view/item/context": [
       {
-        "command": "xxx",
+        "command": "...",
         "when": "view == javaProjectExplorer && viewItem =~ /java:project(?=.*?\\b\\+maven\\b)(?=.*?\\b\\+uri\\b)/",
-        "group": "inline"
+        "group": "...
       }
-    [
+    ]
   }
 }
 ```
