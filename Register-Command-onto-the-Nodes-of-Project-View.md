@@ -54,6 +54,18 @@ For each node type, it may have some attributes. Every attribute will start with
 **Jar Node**:
 - `+referencedLibrary`: Referenced Library jar
 
+### Sorting of groups
+Menu items can be sorted into groups. They are sorted in lexicographical order with the following defaults/rules. You can add menu items to these groups or add new groups of menu items in between, below, or above.
+
+The Project explorer context menu has these default groups:
+
+- `1_new`: Commands related to create something, like Java class, package, etc...
+- `6_copypath`: Commands related to copying file paths.
+- `7_modification`: Commands related to the modification of file.
+- `8_execution`: Commands related to execution, like run and debug.
+
+![image](https://user-images.githubusercontent.com/6193897/95959164-b30d1780-0e34-11eb-83f7-4bc84f38789d.png)
+
 ### Usage example:
 For example, A node for a Maven project may have the following context value:
 
