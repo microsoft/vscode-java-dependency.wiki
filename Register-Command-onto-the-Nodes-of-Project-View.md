@@ -46,13 +46,13 @@ For each node type, it may have some attributes. Every attribute will start with
 - `+source`: Source package
 - `+binary`: Binary package (Expanded inside a binary jar)
 
-**Jar Node**:
-- `+referencedLibrary`: Referenced Library jar
-
 **Type Node**
 - `+enum`: An enum
 - `+interface`: An interface
 - `+class`: A class
+
+**Jar Node**:
+- `+referencedLibrary`: Referenced Library jar
 
 ### Usage example:
 For example, A node for a Maven project may have the following context value:
