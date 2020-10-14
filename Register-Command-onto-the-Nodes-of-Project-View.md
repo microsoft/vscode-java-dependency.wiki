@@ -10,15 +10,15 @@ Currently, available node types are:
 - `container`
 - `packageRoot`
 - `package`
-- `jar`
-
-Not available node types are:
-- `folder`
-- `file`
 - `type` (class, enum, interface,...)
+- `jar`
+- `file`
+
+Currently. not available node types are:
+- `folder`
 
 Below picture illustrates the different node types
-![image](https://user-images.githubusercontent.com/6193897/91000101-f4363780-e5fa-11ea-9190-44799dd7bd38.png)
+![image](https://user-images.githubusercontent.com/6193897/95952265-60c6f900-0e2a-11eb-80bb-5ba0df3dbda3.png)
 
 ### Attributes:
 For each node type, it may have some attributes. Every attribute will start with a `+`.
@@ -48,6 +48,11 @@ For each node type, it may have some attributes. Every attribute will start with
 
 **Jar Node**:
 - `+referencedLibrary`: Referenced Library jar
+
+**Type Node**
+- `+enum`: An enum
+- `+interface`: An interface
+- `+class`: A class
 
 ### Usage example:
 For example, A node for a Maven project may have the following context value:
