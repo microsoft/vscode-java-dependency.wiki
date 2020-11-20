@@ -3,40 +3,40 @@ Currently, the Java Project Manager offers two effective modes to help you expor
 ### Export Wizard
 In the `Java Project` explorer, you can see an export button on the title. When you hover on it, you will see `Export Jar...` as the following picture shows:
 
-![image](/images/Export.jpg)
+![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/Export.jpg)
 
 You can click this button to start the export process.
 #### Determine Workspace
 If your VS Code workspace has multiple folders, you may choose one workspace folder as the project folder to export:
 
-![image](/images/DetermineWorkspace.jpg)
+![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/DetermineWorkspace.jpg)
 
 The other way to export jar with a specific workspace is clicking the inline button in the workspace Node of the `Java Project` explorer, as the following picture shows:
 
-![image](/images/InlineExport.jpg)
+![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/InlineExport.jpg)
 
 If you use inline button to export jar, the export process will automatically export the chosen project. However, if your workspace has only one workspace folder, no action is required in this step. 
 #### Determine Main Class
 Then, if one or more executable classes containing main method are found in your project, you will see the wizard to choose the main class:
 
-![image](/images/DetermineMainClass.jpg)
+![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/DetermineMainClass.jpg)
 
 In this step, your chosen main class will be the `Main-Class` attribute in the `MANIFEST.MF` of the output jar. You can choose `<without main class>` to keep the `Main-Class` of the `MANIFEST.MF` empty or click the back button on the top left corner of the wizard to return to the last step.
 #### Determine Elements
 After that, you will see the wizard choosing the elements of the output jar. You will see a list including output folders and the dependency artifacts of the project:
 
-![image](/images/DetermineElements.jpg)
+![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/DetermineElements.jpg)
 
 As shown in the above picture, each element has a description to present the scope. The `runtime` elements are chosen by default while the `test` ones are not. You can choose the elements you need and click `OK`. This will start the export process and show progress message in the status bar.
 #### Success
 If everything goes well, you will see a notification to tell you that the export process is successfully finished.
 
-![image](/images/Output.jpg)
+![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/Output.jpg)
 
 ### Target Path Setting
 You can change the setting `java.project.exportJar.targetPath` to specific the output path of export jar. VS Code variables are allowed in this setting. If you want to select the output location manually when exporting the jar file, simply leave it empty or set it to `askUser`.
 
-![image](/images/Setting.jpg)
+![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/Setting.jpg)
 
 ### Advanced: Custom Export Task
 For advanced usages such as automatic exporting jar, you can use export task to customize what to export. The available template of tasks can be found at `Terminal->Configure Tasks...`. Here is an example of tasks.json including an export jar task:
