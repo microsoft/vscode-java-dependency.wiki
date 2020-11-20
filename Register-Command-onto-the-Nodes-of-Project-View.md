@@ -13,8 +13,6 @@ Currently, available node types are:
 - `type` (class, enum, interface,...)
 - `jar`
 - `file`
-
-Currently. not available node types are:
 - `folder`
 
 Below picture illustrates the different node types
