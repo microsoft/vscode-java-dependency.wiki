@@ -96,7 +96,7 @@ The following attributes are mandatory for every task configuration:
 Here are some optional attributes available to all launch configurations:
 
 - `mainClass` - the `Main-Class` in `MANIFEST.MF`. If this attribute is not specified, the wizard to select the mainClass will appear during the export process.
-- `targetPath` - the target path of jar. VS Code variables is available in this attribute. If this attribute is not specified, the export process will apply the setting `java.project.exportJar.targetPath`.
+- `targetPath` - the target path of jar. VS Code variables are available in this attribute. If this attribute is not specified, the export process will apply the setting `java.project.exportJar.targetPath`.
 - `elements` - The array of elements to export. If this attribute is not specified, the wizard to select the elements will appear during the export process. This attribute is using glob patterns so you can also use `!` to specify which not to include. Both absolute path and relative path to the workspace folder are supported here.
 
 These reserved words are available in the `elements`:
