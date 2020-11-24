@@ -112,7 +112,7 @@ You can run the custom task by clicking `Terminal -> Run Task` :
 
 ![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/RunTask.jpg)
 
-and select the `java` type:
+and select `java`:
 
 ![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/RunTaskJava.jpg)
 
