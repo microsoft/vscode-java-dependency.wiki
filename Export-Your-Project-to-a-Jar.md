@@ -1,4 +1,4 @@
-Currently, the Java Project Manager offers two effective modes to help you export a workspace to a jar. The primary one offers an exporting wizard, which will guide you to export your workspace to a jar by some steps. The advanced one exports jar by custom tasks. You can create your own export [task](https://code.visualstudio.com/docs/editor/tasks) by defining some attributes. You can run it to export jar without any extra step then.
+Currently, the Java Project Manager offers two effective modes to help you export a jar file from a workspace folder. The primary one offers an exporting wizard, which will guide you to export your workspace to a jar by some steps. The advanced one exports jar by custom tasks. You can create your own export [task](https://code.visualstudio.com/docs/editor/tasks) by defining some attributes. You can run it to export jar without any extra step then.
 
 ### Export Wizard
 
@@ -18,7 +18,7 @@ The other way to export jar with a specific workspace is clicking the inline but
 
 ![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/InlineExport.jpg)
 
-> note: If you use inline button to export jar, the export process will automatically export the chosen workspace and you don't need to choose it manually. If your workspace has only one workspace folder, no action is required in this step.
+> note: If you use inline button to export jar, the export process will automatically export the chosen workspace folder.
 
 #### Determine Main Class
 
@@ -79,7 +79,7 @@ Here is an example of tasks.json including an export jar task:
         "${dependencies}",
         "${testDependencies}",
         "!${compileOutput}/demo/innerPkg",
-        "C:/work/demo/test.iml"
+        "C:/work/demo/LICENSE"
       ],
       "problemMatcher": []
     }
@@ -91,11 +91,11 @@ Here is an example of tasks.json including an export jar task:
 The following attributes are mandatory for every task configuration:
 
 - `type` - the type of export jar task, should always be `java`.
-- `label` - the name of export jar task. When you are going to run a task from `Terminal->Run Task...`, the labels of all available tasks will appear in the list.
+- `label` - the name of export jar task. When you are going to run a task from `Terminal -> Run Task...`, the labels of all available tasks will appear in the list.
 
 Here are some optional attributes available to all launch configurations:
 
-- `mainClass` - the `Main-Class` in `MANIFEST.MF`. If this attribute is not specified, the wizard to select the mainClass will appear during the export process.
+- `mainClass` - the `Main-Class` in `MANIFEST.MF`. If this attribute is not specified, the wizard to select the Main class will appear during the export process.
 - `targetPath` - the target path of jar. VS Code variables are available in this attribute. If this attribute is not specified, the export process will apply the setting `java.project.exportJar.targetPath`.
 - `elements` - The array of elements to export. If this attribute is not specified, the wizard to select the elements will appear during the export process. This attribute is using glob patterns so you can also use `!` to specify which not to include. Both absolute path and relative path to the workspace folder are supported here.
 
@@ -106,9 +106,9 @@ These reserved words are available in the `elements`:
 - `${dependencies}` - the artifact dependencies in the runtime scope.
 - `${testDependencies}` - the artifact dependencies in the test scope.
 
-> note : The reserved words can be used to stand for a specific project. For example, if your workspace includes more than one workspace folder, one of them is `demo`. The `${compileOutput}` will stand for the folders containing output class files in the runtime scope of all the workspace folders while the `${compileOutput:demo}` stands for those of folder `demo` only.
+> note : The reserved words can be used to stand for a specific project. For example, if your workspace folder includes more than one project, one of them is `demo`. The `${compileOutput}` will stand for the folders containing output class files in the runtime scope of all the projects while the `${compileOutput:demo}` stands for those of the project `demo` only.
 
-You can run the custom task by clicking `Terminal->Run Task` :
+You can run the custom task by clicking `Terminal -> Run Task` :
 
 ![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/RunTask.jpg)
 
