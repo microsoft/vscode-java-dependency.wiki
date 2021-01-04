@@ -92,6 +92,7 @@ The following attributes are mandatory for every task configuration:
 
 - `type` - the type of export jar task, should always be `java`.
 - `label` - the name of export jar task. When you are going to run a task from `Terminal -> Run Task...`, the labels of all available tasks will appear in the list.
+> Note: To distinguish the custom task and the default task, we recommend changing the default label of the task.
 
 Here are some optional attributes available to all launch configurations:
 
