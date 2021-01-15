@@ -39,15 +39,18 @@ For each node type, it may have some attributes. Every attribute will start with
 **Package Root Node**:
 - `+source`: Source package root.
 - `+resource`: Resource package root
+- `+test`: Is on test source path
 
 **Package Node**:
 - `+source`: Source package
+- `+test`: Is on test source path
 - `+binary`: Binary package (Expanded inside a binary jar)
 
 **Type Node**
 - `+enum`: An enum
 - `+interface`: An interface
 - `+class`: A class
+- `+test`: Is on test source path
 
 **Jar Node**:
 - `+referencedLibrary`: Referenced Library jar
