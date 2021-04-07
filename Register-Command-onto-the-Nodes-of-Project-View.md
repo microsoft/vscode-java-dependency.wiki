@@ -29,6 +29,7 @@ For each node type, it may have some attributes. Every attribute will start with
 - `+java`: Java project
 - `+maven`: Maven project
 - `+gradle`: Gradle project
+- `+unmanagedFolder`: Unmanaged folder (project without build tools)
 
 **Container Node**:
 - `+jre`: Container for JRE
@@ -64,6 +65,7 @@ The Project explorer context menu has these default groups:
 - `6_copypath`: Commands related to copying file paths.
 - `7_modification`: Commands related to the modification of file.
 - `8_execution`: Commands related to execution, like run and debug.
+- `9_configuration`: Commands related to configurations, like update project, configure classpath, etc... 
 
 ![image](https://user-images.githubusercontent.com/6193897/95959164-b30d1780-0e34-11eb-83f7-4bc84f38789d.png)
 
