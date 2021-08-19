@@ -93,3 +93,5 @@ If you want to register a command on that node, you can write your when clause i
   }
 }
 ```
+
+> Note, the example uses positive lookahead `(?=)` to search the interested attributes, if you want to exclude attributes, you can also use negative lookahead: `(?!)`
