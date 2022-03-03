@@ -50,7 +50,7 @@ If everything goes well, you will see a notification telling you that the export
 
 ### Target Path Setting
 
-You can change the setting `java.project.exportJar.targetPath` to specific the output path of the exported jar. If you want to select the output location manually when exporting the jar file, simply leave it empty or set it to `askUser`.
+You can change the setting `java.project.exportJar.targetPath` to specific the output path of the exported jar. You can leave it empty if you want to manually select the output location.
 
 ![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/Setting.jpg)
 
