@@ -69,8 +69,8 @@ Here is an example of tasks.json including an export jar task:
   "version": "2.0.0",
   "tasks": [
     {
-      "type": "java",
-      "label": "java: exportjar:demo",
+      "type": "java (buildArtifact)",
+      "label": "java (buildArtifact):demo",
       "mainClass": "demo.App",
       "targetPath": "${workspaceFolder}/${workspaceFolderBasename}.jar",
       "elements": [
@@ -90,7 +90,7 @@ Here is an example of tasks.json including an export jar task:
 
 The following attributes are mandatory for every task configuration:
 
-- `type` - the type of export jar task, should always be `java`.
+- `type` - the type of export jar task, should always be `java (buildArtifact)`.
 - `label` - the name of export jar task. When you are going to run a task from `Terminal -> Run Task...`, the labels of all available tasks will appear in the list.
 > Note: To distinguish the custom task and the default task, we recommend changing the default label of the task.
 
@@ -113,7 +113,7 @@ You can run the custom task by clicking `Terminal -> Run Task` :
 
 ![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/RunTask.jpg)
 
-and select `java`:
+and select `java (buildArtifact)`:
 
 ![image](https://raw.githubusercontent.com/wiki/microsoft/vscode-java-dependency/images/RunTaskJava.jpg)
 
