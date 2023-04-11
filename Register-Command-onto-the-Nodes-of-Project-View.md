@@ -22,39 +22,40 @@ Below picture illustrates the different node types
 For each node type, it may have some attributes. Every attribute will start with a `+`.
 
 #### Common Attributes:
-- `+uri`: The node has uri
+- `+uri`: The node has uri with file scheme.
 
 #### Specific Attributes:
 **Project Node**:
-- `+java`: Java project
-- `+maven`: Maven project
-- `+gradle`: Gradle project
-- `+unmanagedFolder`: Unmanaged folder (project without build tools)
+- `+java`: Java project.
+- `+maven`: Maven project.
+- `+gradle`: Gradle project.
+- `+unmanagedFolder`: Unmanaged folder (project without build tools).
 
 **Container Node**:
-- `+jre`: Container for JRE
-- `+maven`: Container for Maven
-- `+gradle`: Container for Gradle
-- `+referencedLibrary`: Container for Referenced Libraries
+- `+jre`: Container for JRE.
+- `+maven`: Container for Maven.
+- `+gradle`: Container for Gradle.
+- `+referencedLibrary`: Container for Referenced Libraries.
 
 **Package Root Node**:
 - `+source`: Source package root.
-- `+resource`: Resource package root
-- `+test`: Is on test source path
+- `+resource`: Resource package root.
+- `+test`: Is on test source path.
 
 **Package Node**:
-- `+source`: Source package
-- `+test`: Is on test source path
-- `+binary`: Binary package (Expanded inside a binary jar)
+- `+source`: Source package.
+- `+test`: Is on test source path.
+- `+binary`: Binary package (Expanded inside a binary jar).
 
 **Type Node**
-- `+enum`: An enum
-- `+interface`: An interface
-- `+class`: A class
-- `+test`: Is on test source path
+- `+source`: a source type.
+- `+enum`: An enum.
+- `+interface`: An interface.
+- `+class`: A class.
+- `+test`: Is on test source path.
 
 **Jar Node**:
-- `+referencedLibrary`: Referenced Library jar
+- `+referencedLibrary`: Referenced Library jar.
 
 ### Sorting of groups
 Menu items can be sorted into groups. They are sorted in lexicographical order with the following defaults/rules. You can add menu items to these groups or add new groups of menu items in between, below, or above.
