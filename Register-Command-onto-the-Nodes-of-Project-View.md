@@ -48,7 +48,6 @@ For each node type, it may have some attributes. Every attribute will start with
 - `+binary`: Binary package (Expanded inside a binary jar).
 
 **Type Node**
-- `+source`: a source type.
 - `+enum`: An enum.
 - `+interface`: An interface.
 - `+class`: A class.
